@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1c3b2c">
+  <title>Nirasika Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-page="home"><span class="brand-mark">N</span><span>Nirasika<small>COFFEE HOUSE</small></span></a>
+    <nav><button class="nav-link active" data-page="home">Beranda</button><button class="nav-link" data-page="menu">Menu</button></nav>
+    <button class="cart-nav" data-page="cart">Keranjang <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section id="home-page" class="page active">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">A LITTLE PAUSE, A BETTER DAY</p>
+          <h1>Temukan jeda<br><em>dalam setiap</em> tegukan.</h1>
+          <p class="hero-desc">Racikan sederhana, rasa yang istimewa. Selamat datang di Nirasika Coffee.</p>
+          <button class="btn btn-gold" data-page="menu">Jelajahi Menu <span>↗</span></button>
+          <div class="hero-note"><span class="dot"></span> Demo pemesanan · Meja 01</div>
+        </div>
+        <div class="hero-art">
+          <div class="coffee-circle"><div class="cup">☕</div></div>
+          <div class="art-caption">SLOW DOWN<br>AND SIP SLOWLY</div>
+        </div>
+      </div>
+      <div class="welcome-strip"><span>01 / NIRASIKA EXPERIENCE</span><strong>Good coffee, good company, good moments.</strong><span>EST. 2026</span></div>
+      <section class="featured">
+        <div><p class="eyebrow">PILIHAN HARI INI</p><h2>Teman terbaik<br>untuk harimu.</h2></div>
+        <div class="feature-card"><div class="feature-icon">☕</div><div><b>Signature Coffee</b><p>Karakter rasa yang hangat dan seimbang.</p></div><button data-page="menu" class="round-arrow">↗</button></div>
+        <div class="feature-card"><div class="feature-icon">🥐</div><div><b>Fresh Companion</b><p>Teman kecil untuk setiap waktu santai.</p></div><button data-page="menu" class="round-arrow">↗</button></div>
+      </section>
+    </section>
+
+    <section id="menu-page" class="page">
+      <div class="page-heading"><p class="eyebrow">OUR SELECTION</p><h1>Menu <em>Nirasika.</em></h1><p>Pilih racikan favoritmu hari ini.</p></div>
+      <div class="menu-tools"><input id="search-menu" type="search" placeholder="Cari menu favorit..." aria-label="Cari menu"><div id="categories" class="categories"></div></div>
+      <div id="menu-grid" class="menu-grid"></div>
+    </section>
+
+    <section id="detail-page" class="page">
+      <button class="back-link" data-page="menu">← Kembali ke menu</button>
+      <div id="detail-content"></div>
+    </section>
+
+    <section id="cart-page" class="page">
+      <div class="page-heading"><p class="eyebrow">YOUR ORDER</p><h1>Keranjang <em>Pesanan.</em></h1><p>Periksa kembali pesananmu sebelum melanjutkan.</p></div>
+      <div id="cart-content"></div>
+    </section>
+
+    <section id="payment-page" class="page">
+      <div class="page-heading"><p class="eyebrow">PAYMENT</p><h1>Pembayaran <em>Pesanan.</em></h1><p>Selesaikan pembayaran untuk melanjutkan pesanan.</p></div>
+      <div id="payment-content"></div>
+    </section>
+
+    <section id="confirmation-page" class="page">
+      <div id="confirmation-content"></div>
+    </section>
+
+    <section id="status-page" class="page">
+      <div class="page-heading"><p class="eyebrow">ORDER TRACKING</p><h1>Lacak <em>Pesanan.</em></h1><p>Pantau proses pesananmu secara langsung.</p></div>
+      <div id="status-content"></div>
+    </section>
+  </main>
+
+  <footer><span class="footer-brand">Nirasika Coffee</span><span>Made for your little pause.</span><span>© 2026</span></footer>
+  <div id="toast" class="toast"></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
